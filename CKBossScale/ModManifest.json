@@ -1,0 +1,17 @@
+{
+    "guid": "9a41665273e74940845bf9a30f7c354e",
+    "name": "CKBossScale",
+    "displayName": "CK Boss Scale (boss health for a fixed player count)",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 2,
+    "files": [
+        {
+            "path": "Scripts/CKBossScale.cs",
+            "guid": "94a694c8781e457da3edac6b2a3dee24"
+        }
+    ],
+    "dependencies": []
+}

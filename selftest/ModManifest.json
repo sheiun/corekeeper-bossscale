@@ -1,0 +1,21 @@
+{
+    "guid": "9a41665273e74940845bf9a30f7c354e",
+    "name": "CKBossScale",
+    "displayName": "CK Boss Scale (SELF-TEST BUILD - do not deploy)",
+    "skipSafetyChecks": false,
+    "disableScripts": false,
+    "accessesExtraAssemblies": true,
+    "disableHarmonyPatching": true,
+    "requiredOn": 2,
+    "files": [
+        {
+            "path": "Scripts/CKBossScale.cs",
+            "guid": "94a694c8781e457da3edac6b2a3dee24"
+        },
+        {
+            "path": "Scripts/CKBossScaleSelfTest.cs",
+            "guid": "9ff38468ac5c4d8b80c5e2ed3a18b3b1"
+        }
+    ],
+    "dependencies": []
+}
